@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Car Service Center</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Welcome to My Car Service Center</h1>
+
+<p>Professional Car Repair & Service</p>
+
+<script src="script.js"></script>
+
+</body>
+</html>
